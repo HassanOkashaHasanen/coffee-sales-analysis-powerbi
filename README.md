@@ -44,7 +44,7 @@ The analysis aims to answer the following questions:
 
 1. Product Performance
 
-- Total Revenue: $115,049.
+- Total Revenue: $115,432.
 - Highest Revenue Product: Latte.
 - Highest Sales Volume Product: Americano with Milk.
 - Two products contribute approximately 46% of total revenue.
@@ -52,7 +52,7 @@ The analysis aims to answer the following questions:
 2. Revenue Growth
 
 - March 2025 revenue reached approximately $9,986.
-- Revenue increased by approximately 92.9% compared to March 2024.
+- Revenue increased by approximately 79.6% compared to March 2024.
 
 3. Peak Sales Periods
 

@@ -59,7 +59,7 @@ Maintain a smooth electronic payment experience.
 
 📈 Interactive Dashboard
 
-![Coffee Shop Sales Dashboard](./Dashboard.png)
+![Coffee Shop Sales Dashboard](./Dashboard.jpeg)
 
 🔗 View Live Power BI Dashboard
 

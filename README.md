@@ -58,7 +58,9 @@ Monitor product performance to support business decisions.
 Maintain a smooth electronic payment experience.
 
 📈 Interactive Dashboard
+
 ![Coffee Shop Sales Dashboard](./Dashboard.png)
+
 🔗 View Live Power BI Dashboard
 
 

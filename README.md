@@ -1,80 +1,74 @@
 ☕ Coffee Shop Sales Analysis | Excel & Power BI
 
-Turning Sales Data into Business Growth Opportunities
+Turning Raw Sales Data into Actionable Business Insights
 
 📌 Project Overview
 
-This project analyzes coffee shop sales transactions to uncover business insights, understand customer purchasing patterns, evaluate product performance, and identify opportunities for revenue growth.
+This project focuses on analyzing coffee shop sales data to uncover business insights, evaluate product performance, understand sales trends, and identify opportunities for revenue growth.
 
-Using Excel and Power BI, the project transforms raw sales data into meaningful insights through interactive dashboards and business-focused analysis.
+Using Microsoft Excel and Power BI, the project transforms raw transaction data into meaningful insights through data preparation, analysis, and interactive visualization.
 
 🎯 Business Objectives
 
-The analysis aims to answer the following questions:
+The main objectives of this analysis are to:
 
-- What is the total revenue and number of sales transactions?
-- Which products generate the highest revenue and sales volume?
-- What are the peak sales days and time periods?
-- What patterns can be identified in customer payment behavior?
-- How can sales data support better business decisions?
-
+Evaluate overall sales performance and revenue trends.
+Identify the best-performing products by revenue and sales volume.
+Analyze sales patterns across different days and time periods.
+Understand customer payment preferences.
+Provide data-driven recommendations to support business decisions.
 📊 Dataset Overview
-
-- Source: Kaggle
-- Period: March 1, 2024 – March 23, 2025
-- Total Transactions: 3,636
-- Products: 8
-- Main Fields: Date, Time, Product Type, Price, Payment Method, Card Number.
-
+Source: Kaggle
+Analysis Period: March 1, 2024 – March 23, 2025
+Total Transactions: 3,636
+Number of Products: 8
+Key Attributes: Date, Time, Product Type, Price, Payment Method, and Card Number.
 🛠️ Tools & Technologies
-
-- Microsoft Excel: Data cleaning and preparation.
-- Microsoft Power BI: Data analysis, visualization, and interactive dashboard development.
-
-🔄 Data Analysis Process
-
-1. Data Extraction from Kaggle.
-2. Data Cleaning and Transformation using Excel.
-3. Creating additional analytical columns.
-4. Loading prepared data into Power BI.
-5. Developing interactive dashboards.
-6. Extracting business insights and recommendations.
-
+Microsoft Excel: Data cleaning, formatting, and preparation.
+Microsoft Power BI: Data analysis, KPI development, and interactive dashboard creation.
+Power Query: Data transformation and preparation. (Include only if used.)
+DAX: Calculated measures and business KPIs. (Include only if used.)
+🔄 Project Workflow
+Data Collection: Obtaining the raw dataset from Kaggle.
+Data Cleaning: Checking data quality, handling inconsistencies, and preparing the dataset using Excel.
+Data Transformation: Creating additional analytical columns and preparing data for analysis.
+Data Modeling: Loading and organizing the prepared data in Power BI.
+Data Analysis: Evaluating sales performance, product trends, and payment behavior.
+Dashboard Development: Building an interactive dashboard to communicate key findings.
+Business Insights: Translating analytical results into actionable recommendations.
 🔍 Key Business Insights
-
 1. Product Performance
-
-- Total Revenue: $115,432.
-- Highest Revenue Product: Latte.
-- Highest Sales Volume Product: Americano with Milk.
-- Two products contribute approximately 46% of total revenue.
-
-2. Revenue Growth
-
-- March 2025 revenue reached approximately $9,986.
-- Revenue increased by approximately 79.6% compared to March 2024.
-
-3. Peak Sales Periods
-
-- Afternoon period accounts for 41% of revenue.
-- Morning period accounts for 33%.
-- Night period accounts for 26%.
-- Tuesday recorded the highest sales volume.
-
+Total Revenue: $115,432.
+Highest Revenue Product: Latte.
+Highest Sales Volume Product: Americano with Milk.
+The top two products contribute approximately 46% of total revenue.
+2. Revenue Trends
+March 2025 revenue reached approximately $9,986.
+Revenue increased by approximately 79.6% compared to March 2024.
+3. Sales Patterns
+Afternoon sales account for 41% of total revenue.
+Morning sales account for 33%.
+Night sales account for 26%.
+Tuesday recorded the highest sales volume.
 4. Payment Behavior
-
-- 97.6% of transactions were made using electronic payments.
-- 2.4% were cash payments.
-
+Electronic payments account for 97.6% of transactions.
+Cash payments account for 2.4%.
 💡 Business Recommendations
 
-- Maintain sufficient stock levels for top-performing products.
-- Introduce targeted promotions during low-sales periods.
-- Optimize staffing and inventory allocation based on peak demand periods.
+Based on the analysis, the following actions are recommended:
 
-📈 Dashboard
+Inventory Optimization: Maintain sufficient stock of high-performing products, especially Latte and Americano with Milk.
+Targeted Promotions: Introduce promotional campaigns during low-sales periods to improve revenue distribution.
+Staffing Optimization: Allocate staff efficiently based on peak sales periods.
+Product Strategy: Monitor the performance of top revenue-generating products to support pricing and product decisions.
+Payment Experience: Prioritize a smooth electronic payment experience while maintaining cash payment options.
+📈 Dashboard Preview
 
-Interactive Power BI dashboard and project presentation will be available in this repository.
+!Coffee Shop Sales Dashboard
+
+🔗 View Interactive Power BI Dashboard
+
+Update the file names and folders according to the actual repository structure.
 
 👨‍💻 Author
 
@@ -82,8 +76,7 @@ Hassan Okasha
 
 Junior Data Analyst | Excel | SQL | Power BI | Data Analytics
 
-"LinkedIn" (https://www.linkedin.com/in/hassanokasha/) | "Behance" (https://www.behance.net/HassanOkasha)
+LinkedIn: Hassan Okasha
+Behance: Hassan Okasha
 
----
-
-This project was developed as part of a Data Analytics learning journey.
+⭐ If you find this project useful, feel free to explore the repository and share your feedback.

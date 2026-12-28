@@ -61,7 +61,7 @@ Maintain a smooth electronic payment experience.
 
 ![Coffee Shop Sales Dashboard](./Dashboard.jpeg)
 
-🔗 View Live Power BI Dashboard
+scan QR Code to view live Dashboard
 
 
 👨‍💻 Author
@@ -70,7 +70,7 @@ Hassan Okasha
 
 Junior Data Analyst | Excel | SQL | Power BI | Data Analytics
 
-LinkedIn: Hassan Okasha
-Behance: Hassan Okasha
+"LinkedIn" (https://www.linkedin.com/in/hassanokasha/) 
+
 
 ⭐ If you find this project useful, feel free to explore the repository and share your feedback.

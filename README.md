@@ -1,87 +1,73 @@
-☕ تحليل مبيعات مقهى | Excel & Power BI
+☕ Coffee Shop Sales Analysis | Excel & Power BI
 
-تحويل بيانات المبيعات إلى رؤى تحليلية تدعم اتخاذ القرارات التجارية
+Turning Raw Sales Data into Actionable Business Insights
 
-📌 نبذة عن المشروع
+📌 Project Overview
 
-يهدف هذا المشروع إلى تحليل بيانات مبيعات أحد المقاهي بهدف اكتشاف الأنماط والاتجاهات البيعية، وتقييم أداء المنتجات، وفهم سلوك العملاء في عمليات الشراء والدفع، وتحديد الفرص المتاحة لزيادة الإيرادات وتحسين الأداء التجاري.
+This project analyzes coffee shop sales transactions to uncover business insights, understand customer purchasing patterns, evaluate product performance, and identify opportunities for revenue growth.
 
-تم استخدام Microsoft Excel وPower BI لتنظيف البيانات وتجهيزها وتحليلها، ثم تحويلها إلى مؤشرات أداء وتقارير مرئية تساعد على فهم النتائج واتخاذ قرارات مبنية على البيانات.
+Using Microsoft Excel and Power BI, the project transforms raw sales data into meaningful insights through data preparation, analysis, and interactive dashboards.
 
-🎯 أهداف المشروع
+🎯 Business Objectives
+Evaluate overall sales performance and revenue trends.
+Identify the best-performing products by revenue and sales volume.
+Analyze sales patterns across different days and time periods.
+Understand customer payment preferences.
+Provide data-driven business recommendations.
+📊 Dataset Overview
+Source: Kaggle
+Analysis Period: March 1, 2024 – March 23, 2025
+Total Transactions: 3,636
+Number of Products: 8
+Key Attributes: Date, Time, Product Type, Price, Payment Method, Card Number.
+🛠️ Tools & Technologies
+Microsoft Excel – Data Cleaning and Preparation.
+Microsoft Power BI – Data Analysis and Dashboard Development.
+Power Query – Data Transformation (if used).
+DAX – Calculated Measures and KPIs (if used).
+🔄 Project Workflow
+Data Collection.
+Data Cleaning and Preparation.
+Data Transformation.
+Data Modeling.
+Data Analysis.
+Dashboard Development.
+Business Insights and Recommendations.
+🔍 Key Business Insights
+1. Product Performance
+Total Revenue: $115,432.
+Highest Revenue Product: Latte.
+Highest Sales Volume Product: Americano with Milk.
+Top two products contribute approximately 46% of total revenue.
+2. Revenue Trends
+March 2025 revenue reached approximately $9,986.
+Revenue increased by approximately 79.6% compared to March 2024.
+3. Sales Patterns
+Afternoon: 41% of revenue.
+Morning: 33% of revenue.
+Night: 26% of revenue.
+Tuesday recorded the highest sales volume.
+4. Payment Behavior
+Electronic payments: 97.6%.
+Cash payments: 2.4%.
+💡 Business Recommendations
+Optimize inventory for top-performing products.
+Introduce targeted promotions during low-sales periods.
+Optimize staffing based on peak sales hours.
+Monitor product performance to support business decisions.
+Maintain a smooth electronic payment experience.
 
-يركز التحليل على الإجابة عن مجموعة من الأسئلة التجارية:
+📈 Interactive Dashboard
+🔗 View Live Power BI Dashboard
 
-ما إجمالي الإيرادات وعدد المعاملات؟
-ما المنتجات الأكثر تحقيقًا للإيرادات والأعلى من حيث حجم المبيعات؟
-ما أيام الأسبوع والفترات الزمنية الأكثر نشاطًا؟
-ما أنماط استخدام وسائل الدفع المختلفة؟
-كيف يمكن الاستفادة من بيانات المبيعات لتحسين القرارات التجارية؟
-📊 نظرة عامة على البيانات
-مصدر البيانات: Kaggle
-الفترة الزمنية: من 1 مارس 2024 إلى 23 مارس 2025.
-إجمالي المعاملات: 3,636.
-عدد المنتجات: 8 منتجات.
-أهم الأعمدة: التاريخ، الوقت، نوع المنتج، السعر، طريقة الدفع، ورقم البطاقة.
-🛠️ الأدوات والتقنيات المستخدمة
-Microsoft Excel: تنظيف البيانات وتجهيزها وتنظيمها.
-Microsoft Power BI: تحليل البيانات وتصميم لوحات المعلومات التفاعلية.
-Power Query: تحويل البيانات وتجهيزها للتحليل (إذا تم استخدامه).
-DAX: إنشاء المقاييس ومؤشرات الأداء (إذا تم استخدامه).
-🔄 مراحل تنفيذ المشروع
-جمع البيانات: الحصول على مجموعة البيانات من Kaggle.
-تنظيف البيانات: مراجعة البيانات ومعالجة المشكلات والتأكد من جاهزيتها للتحليل باستخدام Excel.
-تجهيز البيانات: إنشاء أعمدة إضافية وتجهيز البيانات للتحليل.
-تحميل البيانات: نقل البيانات المُجهزة إلى Power BI.
-تحليل البيانات: دراسة الإيرادات وأداء المنتجات وأنماط المبيعات وطرق الدفع.
-تصميم لوحة المعلومات: إنشاء Dashboard تفاعلية لعرض المؤشرات والنتائج.
-استخلاص الرؤى: تحويل النتائج التحليلية إلى توصيات تجارية قابلة للتطبيق.
-🔍 أهم النتائج والرؤى التحليلية
-1. تحليل أداء المنتجات
-إجمالي الإيرادات: 115,432 دولارًا.
-أعلى المنتجات تحقيقًا للإيرادات: Latte.
-أعلى المنتجات من حيث حجم المبيعات: Americano with Milk.
-يساهم المنتجان الأعلى في الإيرادات بحوالي 46% من إجمالي الإيرادات.
-2. تحليل نمو الإيرادات
-بلغت إيرادات مارس 2025 حوالي 9,986 دولارًا.
-سجلت الإيرادات نموًا بنحو 79.6% مقارنة بشهر مارس 2024.
-3. تحليل أوقات المبيعات
 
-توزيع الإيرادات حسب الفترة الزمنية:
+👨‍💻 Author
 
-فترة بعد الظهر: 41%.
-الفترة الصباحية: 33%.
-الفترة الليلية: 26%.
-سجل يوم الثلاثاء أعلى حجم للمبيعات.
-4. تحليل سلوك الدفع
-المدفوعات الإلكترونية: 97.6% من إجمالي المعاملات.
-المدفوعات النقدية: 2.4% من إجمالي المعاملات.
-💡 التوصيات التجارية
+Hassan Okasha
 
-بناءً على النتائج السابقة، يمكن اقتراح الإجراءات التالية:
-
-تحسين إدارة المخزون: توفير كميات مناسبة من المنتجات الأعلى مبيعًا، خاصة Latte وAmericano with Milk.
-العروض الترويجية: تقديم عروض مستهدفة خلال الفترات الأقل في المبيعات لتحفيز الطلب.
-توزيع الموظفين: تنظيم عدد الموظفين وفقًا لأوقات الذروة لضمان كفاءة التشغيل.
-تحسين استراتيجية المنتجات: متابعة أداء المنتجات الأعلى تحقيقًا للإيرادات لدعم القرارات المتعلقة بالتسعير والمبيعات.
-تطوير تجربة الدفع: الاهتمام بوسائل الدفع الإلكترونية مع استمرار توفير خيار الدفع النقدي.
-📈 لوحة المعلومات التفاعلية
-
-يمكنك استعراض لوحة المعلومات التفاعلية من خلال الرابط التالي:
-
-🔗 اضغط هنا لعرض لوحة معلومات Power BI
-📂 ملفات المشروع
-📊 تحميل تقرير لوحة المعلومات PDF
-📁 تحميل بيانات المبيعات CSV
-📗 تحميل ملف Excel
-📄 استعراض التقرير العربي: ما وراء كوب القهوة
-👨‍💻 عن صاحب المشروع
-
-حسن عكاشة (Hassan Okasha)
-
-محلل بيانات مبتدئ | Excel | SQL | Power BI | Data Analytics
+Junior Data Analyst | Excel | SQL | Power BI | Data Analytics
 
 LinkedIn: Hassan Okasha
 Behance: Hassan Okasha
 
-⭐ إذا أعجبك المشروع، يسعدني أن تستكشف الملفات وتشارك رأيك وملاحظاتك.
+⭐ If you find this project useful, feel free to explore the repository and share your feedback.
